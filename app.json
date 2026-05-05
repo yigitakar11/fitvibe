@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "FitVibe",
+    "slug": "fitvibe",
+    "version": "1.0.0",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.fitvibe.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#121212"
+      },
+      "permissions": [
+        "CAMERA",
+        "CAMERA_ROLL",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ],
+      "package": "com.fitvibe.app"
+    },
+    "web": {},
+    "plugins": [
+      [
+        "expo-barcode-scanner",
+        {
+          "cameraPermission": "Allow FitVibe to access your camera for barcode scanning."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow FitVibe to access your camera for food photos."
+        }
+      ]
+    ],
+    "userInterfaceStyle": "dark"
+  }
+}
